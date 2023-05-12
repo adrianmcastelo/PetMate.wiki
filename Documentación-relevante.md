@@ -12,17 +12,21 @@ Tras realizar un pequeño estudio de mercado para contemplar las soluciones simi
 
 ## Miwuki Pet Shelter
 Una de las aplicaciones más descargadas del mercado, promocionada por conocidas marcas relacionadas con el cuidado de mascotas.
-Entre sus funcionalidades más destacables están el poder consultar los animales que se encuentran en adopción, de forma similar a lo diseñado para nuestra aplicación, permite ver qué animales se encuentran en adopción, qué casos son más urgentes, así como acceder al detalle de estos. 
+Entre sus funcionalidades más destacables están el poder consultar los animales que se encuentran en adopción, de forma similar a lo diseñado para nuestra aplicación, permite ver qué animales se encuentran en adopción, qué casos son más urgentes, así como acceder al detalle de estos.
+
 ![image](https://github.com/adrianmcastelo/PetMate/assets/72299953/37a6c8a3-1007-4c6b-8c4f-e5082647266c) 
 ![image](https://github.com/adrianmcastelo/PetMate/assets/72299953/c2730d70-e272-4784-af4e-fec6c411454f)
 
 Una vez en el detalle de un animal permite contactar con las protectoras dejándoles un mensaje con nuestros datos para poder adoptar al animal.
+
 ![image](https://github.com/adrianmcastelo/PetMate/assets/72299953/7a075c24-cdd7-4a1b-b6f6-9dc34b437e74)
 
 Cabe destacar la posibilidad de compartir un animal por redes sociales para ayudar en la adopción de este.
+
 ![image](https://github.com/adrianmcastelo/PetMate/assets/72299953/b48dae93-ee42-493d-9b22-9ddd4e882c4d)
 
 Y, por último, permite consultar datos de las protectoras y hacer donaciones a estas.
+
 ![image](https://github.com/adrianmcastelo/PetMate/assets/72299953/9c8eced5-876b-423f-8a30-4122b65396ab)
 
 
