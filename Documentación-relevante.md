@@ -24,10 +24,9 @@ Una vez en el detalle de un animal permite contactar con las protectoras dejánd
 Cabe destacar la posibilidad de compartir un animal por redes sociales para ayudar en la adopción de este.
 
 ![image](https://github.com/adrianmcastelo/PetMate/assets/72299953/b48dae93-ee42-493d-9b22-9ddd4e882c4d)
+![image](https://github.com/adrianmcastelo/PetMate/assets/72299953/9c8eced5-876b-423f-8a30-4122b65396ab)
 
 Y, por último, permite consultar datos de las protectoras y hacer donaciones a estas.
-
-![image](https://github.com/adrianmcastelo/PetMate/assets/72299953/9c8eced5-876b-423f-8a30-4122b65396ab)
 
 
 Además de las funcionalidades ya contempladas en el diseño inicial de nuestra aplicación, poder dejar un mensaje con los datos del cliente a una protectora resulta interesante y puede ser una buena funcionalidad a implementar en un futuro, del mismo modo que compartir el animal en las demás redes sociales para ayudar en la difusión.
@@ -35,9 +34,26 @@ Además de las funcionalidades ya contempladas en el diseño inicial de nuestra 
 Presenta importantes puntos fuertes pero las protectoras se ven obligadas a gestionar la aplicación y sus redes sociales al mismo tiempo, teniendo así que publicar varias veces los anuncios al tener varias plataformas, lo que puede resultar en un mayor abandono de la aplicación.
 
 ## Adoptame
+Esta es otra popular aplicación de este ámbito. Al igual que en la mayoría de aplicaciones similares, permite visualizar la lista de animales. En este caso permite filtrar en la lista según la especie del animal o su estado. Desde la vista de detalle de un animal permite solicitar la adopción de un animal, del mismo modo que la anterior aplicación.
 
+![image](https://github.com/adrianmcastelo/PetMate/assets/72299953/94b27efe-26a4-4392-abda-35ff729942eb)
+![image](https://github.com/adrianmcastelo/PetMate/assets/72299953/88c0edb2-6b00-49a1-8606-5688b3dc2330)
+![image](https://github.com/adrianmcastelo/PetMate/assets/72299953/d5c4cf21-73fd-4c85-8076-2c5356302f09)
+
+Presenta una interfaz bastante simple y poco decorada, lo que la hace poco atraciva para el usuario final.
+
+Ofrecer funcionalidades muy básicas junto con su pobre estética no la hacen la aplicación más amigable de este ámbito.
 
 ## KLYGO
+Esta aplicación se centra en dar visibilidad a los animales.
+Sus principales funcionalidades son el listado de animales el adopción y el uso de un mapa para ubicar las protectoras más cercanas al usuario. Destaca la posiblidad de abrir un chat con una protectora para concretar una adopción. 
+
+![image](https://github.com/adrianmcastelo/PetMate/assets/72299953/0e2d764d-872f-433e-9306-9432cc6ceab7)
+![image](https://github.com/adrianmcastelo/PetMate/assets/72299953/4ffbc158-c637-4d1c-b913-1308cb7d322b)
+![image](https://github.com/adrianmcastelo/PetMate/assets/72299953/8973f961-c477-44f1-a10e-4a98d11c0e84)
+
+Del mismo modo que nuestra aplicación mostrará un listado de animales y un mapa de protectoras. La principal diferencia es el enfoque de la aplicación, KLYGO solo busca la difusión de los distintos animales en adopción, mientras la nuestra, además de esto, trata de aportar un sistema de gestión de protectoras.
+
 
 
 # Arquitectura de comunicaciones
