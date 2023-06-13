@@ -44,7 +44,7 @@
 ### Adrián
 * Implementación de la lógica para añadir animal a favoritos o cambiar su estado en la actividad de detalle de animal
 * Implementación de la actividad de creación de animal
-* Implementación del uso de cámara o galería en la actividad detalle de animal
+* Implementación del uso de cámara o galería en la actividad creación de animal
 * Implementación del uso de cámara o galería en la actividad de registro de protectora
 
 
