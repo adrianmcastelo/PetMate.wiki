@@ -3,7 +3,7 @@ Los componentes de la aplicación se estructurarán de la forma mostrada en el s
 
 
 
-Para la presentación usar:
+Para la presentación pasos:
 - Explicas los roles
 - Describir app y funcionalidades básicas
 - Lean Canvas
