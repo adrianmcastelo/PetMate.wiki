@@ -59,6 +59,7 @@
 * Creación de dialog para aplicar filtros en la lista de detalle de animales
 * Creación de la actividad y fragment de detalle de protectora para poder reutilizarlo
 * Cambios para redirigir desde detalle de animal a detalle de protectora
+* Subir apks finales
 
 ### Jacobo
 * Creación de la actividad del mapa en el registro de protectoras
