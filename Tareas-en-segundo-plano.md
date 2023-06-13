@@ -10,7 +10,7 @@ Todas las funcionalidades que requieren tareas en segundo plano dentro de la apl
 8. MapFragment: Dentro de este fragment se muestra las protectoras registradas en un mapa haciendo uso del SupportMapFragment proporcionado por Google. En esta se realiza una GET al back que devuelve todas las protectoras junto a su información de geoposición.
 9. ProtectoraDetailFragment: En este fragment se muestra la información de una protectora, obtenida a través de una petición GET indicando el id de la protectora.
 
-## Librerías usadas
+## Volley
 Para la implementación de todas las peticiones citadas anteriormente se hizo uso de la librería Volley. Esta es una librería desarrollada por Google para optimizar el envío de peticiones Http desde las aplicaciones Android hacia servidores externos. Este componente actúa como una interfaz de alto nivel, liberandonos a los programadores de la administración de hilos y procesos tediosos de parsing, para permitir publicar fácilmente resultados en el hilo principal.
 
 Las características más potentes que proporciona frente a otras alternativas son:
