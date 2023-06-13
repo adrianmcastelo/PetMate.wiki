@@ -1,4 +1,3 @@
-# Lean Canvas
 
 ## Problemas
 
